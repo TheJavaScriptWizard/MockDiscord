@@ -1,0 +1,77 @@
+.footer-user-profile {
+  display: flex;
+  align-items: center;
+  padding: 0.5rem;
+  background-color: #232428; /* A bit darker than the panel bg */
+  gap: 0.5rem;
+  height: 52px; /* Set a fixed height */
+  box-sizing: border-box;
+}
+
+.avatar-wrapper {
+  position: relative;
+}
+
+.avatar-placeholder {
+  width: 32px;
+  height: 32px;
+  background-color: var(--accent);
+  border-radius: 50%;
+}
+
+.status-dot {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 2px solid #232428;
+}
+.status-dot.online {
+  background-color: var(--green);
+}
+
+.user-info {
+  display: flex;
+  flex-direction: column;
+  line-height: 1;
+  flex-grow: 1;
+  overflow: hidden; /* Prevents long names from breaking layout */
+}
+
+.username {
+  color: var(--text);
+  font-weight: 600;
+  font-size: 0.9rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.user-id {
+  color: var(--grey);
+  font-size: 0.75rem;
+}
+
+.user-controls {
+  display: flex;
+  align-items: center;
+}
+
+.icon-button {
+  background: none;
+  border: none;
+  color: var(--grey);
+  font-size: 1.1rem;
+  padding: 0.25rem;
+  border-radius: 4px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.icon-button:hover {
+  color: var(--text);
+  background-color: var(--bg-lighter);
+}

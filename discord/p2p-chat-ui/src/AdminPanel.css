@@ -1,0 +1,110 @@
+/* ADD THESE STYLES TO src/AdminPanel.css */
+
+.close-button {
+  background: none;
+  border: none;
+  color: var(--grey);
+  font-size: 1.5rem;
+  font-weight: 600;
+  text-align: right;
+  cursor: pointer;
+  padding: 0;
+  margin-bottom: 0.5rem;
+}
+.close-button:hover {
+  color: var(--text);
+  opacity: 1;
+}
+
+/* Tweak the panel box margin */
+.panel-box {
+  background: var(--bg-lighter);
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  /* --- NEW: Add flex-shrink --- */
+  flex-shrink: 0; /* Prevents panels from squishing */
+}
+
+.panel-box {
+  background: var(--bg-lighter);
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+.panel-box h3 {
+  margin-top: 0;
+  border-bottom: 1px solid var(--grey);
+  padding-bottom: 0.5rem;
+}
+.panel-box p {
+  font-size: 0.9rem;
+  color: var(--grey);
+  margin-top: 0;
+}
+.panel-box form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.panel-box input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.6em 1em;
+  font-size: 0.9em;
+  border-radius: 8px;
+  border: 1px solid var(--grey);
+  background: var(--bg);
+  color: var(--text);
+}
+.panel-box button {
+  padding: 0.6em 1.2em;
+  font-size: 0.9em;
+}
+
+.form-error {
+  color: var(--red);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+.form-success {
+  color: var(--green);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+/* For SetupPage success */
+.login-success {
+  color: var(--green);
+  background: #42b88320;
+  padding: 0.75rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.admin-badge {
+  color: var(--accent);
+  font-weight: 600;
+  font-size: 0.8rem;
+}
+.logout-button {
+  /* Add some space from the form above it */
+  margin-top: 1rem; 
+  width: 100%;
+  padding: 0.6em 1.2em;
+  font-size: 0.9em;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  
+  /* Make it red and dangerous */
+  background-color: var(--bg-lighter);
+  color: var(--red);
+  border: 1px solid var(--red);
+  transition: all 0.25s;
+}
+.logout-button:hover {
+  background-color: var(--red);
+  color: white;
+  opacity: 1;
+}

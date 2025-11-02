@@ -1,0 +1,54 @@
+/* src/ChatPage.css */
+
+/* Keep all panel styles */
+.user-list-panel h3 {
+  margin-top: 0;
+  border-bottom: 1px solid var(--grey);
+  padding-bottom: 0.5rem;
+}
+
+.user-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.user-list-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 0.25rem;
+  border-bottom: 1px solid var(--bg-lighter);
+}
+.user-list-item.empty {
+  color: var(--grey);
+  font-style: italic;
+  font-size: 0.9rem;
+}
+
+.chat-button {
+  padding: 0.25rem 0.6rem;
+  font-size: 0.8rem;
+  background-color: var(--green);
+  color: white;
+}
+.chat-button:hover {
+  opacity: 0.8;
+}
+
+.hangup-button {
+  background-color: var(--red);
+}
+.hangup-button:hover {
+  background-color: var(--red);
+  opacity: 0.8;
+}
+
+.controls p {
+  font-size: 0.9rem;
+  color: var(--grey);
+  margin: 0.6em;
+}
+
+/* REMOVE .sidebar-container.left and .sidebar-container.right rules from this file. */
+/* They are now in App.css */
